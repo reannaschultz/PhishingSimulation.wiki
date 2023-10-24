@@ -1,1 +1,42 @@
 Explore each child page to learn more about the phish. 
+
+# Easy - Phish Tempaltes
+Phish that are located in the *Easy* portion of the repo are considered to have a HIGH number of phishing attributes, thus should be easier for a user to spot that this is a phish. 
+### New Employment
+**Template:** https://github.com/reannaschultz/PhishingSimulation/tree/main/Easy/Spear_Phishing/New_Employment_Template
+
+**About:** This is a spear phish that focuses on general community outreach to an employer. 
+
+**Focused Phishing Attributes:**
+* Generic greeting
+* Unsuspected user
+* Spelling errors
+* Not a legit LinkedIn URL
+* Suspicious link when hovering
+
+### Fake Login
+**Template:** https://github.com/reannaschultz/PhishingSimulation/tree/main/Easy/Template_Social_Media/Fake_Login
+
+**About:** This is a Social Media phish that focuses on a fake security notification. 
+
+**Focused Phishing Attributes:**
+* Generic greeting
+* Generic signature
+* Sense of urgency
+* Suspicious link when hovering
+
+### Red Herring
+**Template:** https://github.com/reannaschultz/PhishingSimulation/tree/main/Easy/Template_Social_Media/Red_Herring
+
+**About:** This is a Social Media phish that focuses on a new platform. 
+
+**Focused Phishing Attributes:**
+* Too good to be true
+* Spelling errors
+* Suspicious link when hovering
+* No signature
+
+
+***
+
+
