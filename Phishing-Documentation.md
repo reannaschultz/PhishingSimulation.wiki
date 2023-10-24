@@ -1,6 +1,6 @@
 Explore each child page to learn more about the phish. 
 
-# Easy - Phish Tempaltes
+# Easy - Phish Templates
 Phish that are located in the *Easy* portion of the repo are considered to have a HIGH number of phishing attributes, thus should be easier for a user to spot that this is a phish. 
 ### New Employment
 **Template:** https://github.com/reannaschultz/PhishingSimulation/tree/main/Easy/Spear_Phishing/New_Employment_Template
@@ -49,4 +49,7 @@ Phish that are located in the *Easy* portion of the repo are considered to have 
 
 ***
 
-
+# Medium - Phish Templates
+Phish that are located in the *Medium* portion of the repo are considered to have a MEDIUM number of phishing attributes, thus should be slightly more difficult for a user to spot that this is a phish. 
+### SMS Recruitment
+**Template:** https://github.com/reannaschultz/PhishingSimulation/blob/main/Medium/Smishing/SMS_Recruitment/SMS_Recruitment.PNG
