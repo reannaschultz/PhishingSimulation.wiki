@@ -7,4 +7,5 @@ Use the following links to assist when uploading HTML to your phishing simulator
 * **King Phisher:** https://github.com/rsmusllp/king-phisher/wiki/Templates
 * **Phished:** https://phished.io/blog/how-phished-uses-email-templates-to-make-your-company-safer
 * **PhishingBox:** https://www.phishingbox.com/platform/phishing-simulator/phishing-template-editor
+* **SafeTitan:** https://help.safe.titanhq.com/support/solutions/articles/4000190780-create-simple-phishing-campaign
 * **uPhish:** https://help.usecure.io/en/articles/3214453-creating-a-phishing-simulation
