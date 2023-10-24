@@ -1,5 +1,7 @@
 Explore each child page to learn more about the phish. 
 
+* [Easy Phish Templates](https://github.com/reannaschultz/PhishingSimulation/wiki/Easy-%E2%80%90-Phish-Tempaltes)
+
 # Easy - Phish Templates
 Phish that are located in the *Easy* portion of the repo are considered to have a HIGH number of phishing attributes, thus should be easier for a user to spot that this is a phish. 
 ### New Employment
