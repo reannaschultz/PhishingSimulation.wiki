@@ -36,6 +36,16 @@ Phish that are located in the *Easy* portion of the repo are considered to have 
 * Suspicious link when hovering
 * No signature
 
+### Amozon
+**Template:** https://github.com/reannaschultz/PhishingSimulation/tree/main/Easy/Website_Impersonation/Amozon_Template
+
+**About:** This is a website impersonation phishing focused on Amazon. 
+
+**Focused Phishing Attributes:**
+* Bad spelling
+* Not a legit Amazon domain
+* Not a legit Amazon link when hovering over the URL
+* Generic greeting
 
 ***
 
